@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WHAT IF LAB - Explore science through interactive 2D and 3D experiments and educational learning.">
+    <title>WHAT IF LAB — Explore Beyond</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">✳</span>
+            WHAT IF <span>LAB</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="experiments/index.html">Experiments</a>
+            <a href="ae.html">AE Assistant</a>
+            <a href="#discover">Discover</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">☀</button>
+
+            <a href="experiments/index.html" class="nav-button">
+                Start Exploring ↗
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    THE FUTURE OF LEARNING
+                </div>
+
+                <h1>
+                    What if you could<br>
+                    explore the <span>impossible?</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover science through interactive experiments.
+                    Change variables, explore possibilities and understand
+                    how the universe works.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="experiments/index.html" class="primary-button">
+                        Explore Experiments ↗
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Discover Our Mission
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong>2D + 3D</strong>
+                        <span>Interactive worlds</span>
+                    </div>
+
+                    <div>
+                        <strong>4</strong>
+                        <span>Scientific fields</span>
+                    </div>
+
+                    <div>
+                        <strong>AE</strong>
+                        <span>Learning companion</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="orbital-scene">
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="central-planet"></div>
+
+                    <div class="floating-label label-one">PHYSICS</div>
+                    <div class="floating-label label-two">CHEMISTRY</div>
+                    <div class="floating-label label-three">BIOLOGY</div>
+
+                </div>
+
+                <div class="visual-caption">
+                    <span class="status-dot"></span>
+                    SCIENCE WITHOUT LIMITS
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIMENTS SECTION -->
+        <section class="experiments section" id="experiments">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">YOUR LABORATORY</span>
+                    <h2>Explore the unknown.</h2>
+                </div>
+
+                <a href="experiments/index.html" class="text-link">
+                    Explore all ↗
+                </a>
+
+            </div>
+
+            <div class="experiment-grid">
+
+                <!-- PHYSICS -->
+                <article class="experiment-card physics">
+
+                    <div class="card-icon">✦</div>
+                    <span class="card-category">01 / PHYSICS</span>
+
+                    <h3>Understand the universe.</h3>
+
+                    <p>
+                        Explore motion, gravity, energy, electricity and waves.
+                    </p>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:12px;"
+                       href="experiments/physics/motion.html">
+                        Motion Simulator ↗
+                    </a>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:8px;"
+                       href="experiments/physics/gravity.html">
+                        Gravity Experiment ↗
+                    </a>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:8px;"
+                       href="experiments/physics/electricity.html">
+                        Electricity Experiment ↗
+                    </a>
+
+                </article>
+
+                <!-- CHEMISTRY -->
+                <article class="experiment-card chemistry">
+
+                    <div class="card-icon">◈</div>
+                    <span class="card-category">02 / CHEMISTRY</span>
+
+                    <h3>Discover the invisible.</h3>
+
+                    <p>
+                        Explore atoms, molecules, reactions and matter.
+                    </p>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:12px;"
+                       href="experiments/chemistry/atoms.html">
+                        Atomic Structure ↗
+                    </a>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:8px;"
+                       href="experiments/chemistry/chemical-reactions.html">
+                        Chemical Reactions ↗
+                    </a>
+
+                </article>
+
+                <!-- BIOLOGY -->
+                <article class="experiment-card biology">
+
+                    <div class="card-icon">⌘</div>
+                    <span class="card-category">03 / BIOLOGY</span>
+
+                    <h3>Explore the science of life.</h3>
+
+                    <p>
+                        Discover cells, genetics, ecosystems and evolution.
+                    </p>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:12px;"
+                       href="experiments/biology/cell.html">
+                        Cell Explorer ↗
+                    </a>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:8px;"
+                       href="experiments/biology/photosynthesis.html">
+                        Photosynthesis ↗
+                    </a>
+
+                </article>
+
+                <!-- MATHEMATICS -->
+                <article class="experiment-card mathematics">
+
+                    <div class="card-icon">∑</div>
+                    <span class="card-category">04 / MATHEMATICS</span>
+
+                    <h3>Make numbers meaningful.</h3>
+
+                    <p>
+                        Explore geometry, algebra, functions and graphs.
+                    </p>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:12px;"
+                       href="experiments/mathematics/geometry.html">
+                        Geometry Explorer ↗
+                    </a>
+
+                    <a class="card-arrow"
+                       style="margin-top:0; padding-top:8px;"
+                       href="experiments/mathematics/algebra.html">
+                        Algebra Explorer ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- AE SECTION -->
+        <section class="ae-section section" id="discover">
+
+            <div class="ae-content">
+
+                <span class="eyebrow">YOUR EDUCATIONAL COMPANION</span>
+
+                <h2>Meet <span>AE.</span></h2>
+
+                <p>
+                    Questions lead to discoveries. AE helps you understand
+                    difficult concepts, explore scientific ideas and learn
+                    from your experiments.
+                </p>
+
+                <a href="ae.html" class="primary-button">
+                    Chat with AE ↗
+                </a>
+
+            </div>
+
+            <div class="ae-visual">
+
+                <div class="ae-orb">AE</div>
+
+                <div class="ae-caption">
+                    INTELLIGENCE MEETS CURIOSITY
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section section" id="about">
+
+            <span class="eyebrow">OUR PURPOSE</span>
+
+            <h2>
+                Don't just learn science.<br>
+                <span>Experience it.</span>
+            </h2>
+
+            <p>
+                WHAT IF LAB is an interactive learning environment
+                designed to turn curiosity into understanding.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="logo">
+            WHAT IF <span>LAB</span>
+        </a>
+
+        <p>Explore. Experiment. Discover.</p>
+
+        <span>
+            © <span id="currentYear">2026</span> WHAT IF LAB. All rights reserved.
+        </span>
+
+    </footer>
+
+    <!-- FLOATING AE BUTTON -->
+    <button
+        class="ae-floating"
+        id="aeButton"
+        aria-label="Open AE assistant"
+        type="button">
+
+        <span>✳</span> Ask AE
+
+    </button>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

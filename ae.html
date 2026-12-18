@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Meet AE, the AI learning assistant of WHAT IF LAB.">
+    <title>AE AI Assistant — WHAT IF LAB</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/ae.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="brand">
+            <span class="brand-icon">✳</span>
+            WHAT IF <span>LAB</span>
+        </a>
+
+        <button class="new-chat" id="newChat">
+            <span>＋</span> New conversation
+        </button>
+
+        <div class="sidebar-section">
+            <span class="sidebar-label">YOUR LEARNING SPACE</span>
+
+            <a href="index.html" class="sidebar-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="experiments/index.html" class="sidebar-link">
+                <span>⚗</span> Experiments
+            </a>
+
+            <a href="ae.html" class="sidebar-link active">
+                <span>✳</span> Ask AE
+            </a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-profile">
+                <div class="profile-avatar">AE</div>
+                <div>
+                    <strong>AE Assistant</strong>
+                    <span>WHAT IF LAB</span>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <button class="menu-button" id="menuButton" aria-label="Open menu">
+                ☰
+            </button>
+
+            <div class="topbar-title">
+                <span class="online-dot"></span>
+                AE AI Assistant
+            </div>
+
+            <a href="index.html" class="back-home">
+                Back to website ↗
+            </a>
+
+        </header>
+
+        <!-- CHAT AREA -->
+        <section class="chat-container">
+
+            <div class="welcome-screen" id="welcomeScreen">
+
+                <div class="welcome-orb">
+                    <span>AE</span>
+                    <div class="orb-ring"></div>
+                </div>
+
+                <span class="welcome-label">YOUR AI LEARNING COMPANION</span>
+
+                <h1>
+                    Hello, curious mind.<br>
+                    <span>What shall we discover?</span>
+                </h1>
+
+                <p class="welcome-description">
+                    Explore scientific ideas, understand difficult concepts,
+                    and turn your questions into discoveries.
+                </p>
+
+                <!-- SUGGESTED PROMPTS -->
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card" data-prompt="Explain Newton's laws of motion with examples.">
+                        <span>⚛</span>
+                        <strong>Explore Physics</strong>
+                        <small>Understand motion and forces</small>
+                    </button>
+
+                    <button class="suggestion-card" data-prompt="Explain atomic structure in simple language.">
+                        <span>⚗</span>
+                        <strong>Discover Chemistry</strong>
+                        <small>Explore atoms and reactions</small>
+                    </button>
+
+                    <button class="suggestion-card" data-prompt="Explain how photosynthesis works.">
+                        <span>🌱</span>
+                        <strong>Study Biology</strong>
+                        <small>Discover the science of life</small>
+                    </button>
+
+                    <button class="suggestion-card" data-prompt="Explain algebra using a simple example.">
+                        <span>∑</span>
+                        <strong>Understand Mathematics</strong>
+                        <small>Explore numbers and patterns</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- MESSAGES WILL APPEAR HERE -->
+            <div class="messages" id="messages"></div>
+
+            <!-- CHAT INPUT -->
+            <div class="chat-input-area">
+
+                <div class="chat-input-box">
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Ask AE anything about science..."
+                        rows="1"
+                        aria-label="Write a message"
+                    ></textarea>
+
+                    <button id="sendButton" aria-label="Send message">
+                        ↑
+                    </button>
+
+                </div>
+
+                <p class="input-disclaimer">
+                    AE is an educational assistant. Always verify important information.
+                </p>
+
+                <p class="connection-notice">
+                    AI connection is not configured yet. This is the interface prototype.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/ae.js"></script>
+
+</body>
+</html>
